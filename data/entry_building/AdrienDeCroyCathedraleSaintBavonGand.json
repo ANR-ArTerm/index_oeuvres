@@ -3,12 +3,7 @@
   "QID_wikidata": "https://www.wikidata.org/wiki/Q938154",
   "entry_type": "building",
   "title": "Cathédrale Saint-Bavon",
-  "creator": [
-    {
-      "xml_id": "AdrienDeCroy",
-      "role": "architecte"
-    }
-  ],
+  "creator": [],
   "dateCreated": {
     "startYear": 900,
     "endYear": 1559,
@@ -48,6 +43,11 @@
       "date": "2026-06-01T10:10:43.960118",
       "type": "modified",
       "author": "Jules"
+    },
+    {
+      "date": "2026-12-01T17:55:19.794451",
+      "type": "modified",
+      "author": "Carla"
     }
   ],
   "typology": "cathédrale",
