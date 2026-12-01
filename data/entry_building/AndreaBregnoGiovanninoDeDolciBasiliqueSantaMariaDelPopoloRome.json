@@ -1,5 +1,5 @@
 {
-  "id": "AndreaBregnoGiovanninoDeDolciBasiliqueSantaMariaDelPopoloRome",
+  "id": "AndreaBregnoBaccioPontelliGiovanninoDeDolciBasiliqueSantaMariaDelPopoloRome",
   "QID_wikidata": "https://www.wikidata.org/wiki/Q869513",
   "entry_type": "building",
   "title": "Basilique Santa Maria del Popolo",
@@ -11,7 +11,11 @@
     {
       "xml_id": "GiovanninoDeDolci",
       "role": "architecte"
-    }
+     }, 
+     {
+      "xml_id": "BaccioPontelli",
+       "role": "architecte"
+     }
   ],
   "dateCreated": {
     "startYear": 1099,
