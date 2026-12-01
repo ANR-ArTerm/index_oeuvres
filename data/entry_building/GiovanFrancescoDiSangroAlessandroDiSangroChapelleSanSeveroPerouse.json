@@ -1,18 +1,8 @@
 {
-  "id": "GiovanFrancescoDiSangroAlessandroDiSangroChapelleSanSeveroPerouse",
+  "id": "ChapelleSanSeveroPerouse",
   "QID_wikidata": "https://www.wikidata.org/wiki/Q2957143",
   "entry_type": "building",
   "title": "Chapelle Saint Severe",
-  "creator": [
-    {
-      "xml_id": "GiovanFrancescoDiSangro",
-      "role": "architecte"
-    },
-    {
-      "xml_id": "AlessandroDiSangro",
-      "role": "architecte"
-    }
-  ],
   "dateCreated": {
     "startYear": 1590,
     "endYear": 1613,
@@ -41,7 +31,7 @@
       "storage": "online"
     }
   ],
-  "description": "",
+  "description": "Giovan Francesco di Sangro et Alessandro di Sangro sont à l'origine de la construction de cette chapelle.",
   "commentary": "",
   "history": [
     {
