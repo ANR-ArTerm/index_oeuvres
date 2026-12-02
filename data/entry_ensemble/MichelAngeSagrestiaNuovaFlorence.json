@@ -72,12 +72,12 @@
   "contains_works": [
     {
       "link_type": "appartient à l'ensemble",
-      "xml_id_work": "MichelAngeTombeauJulienMedicis",
+      "xml_id_work": "MichelAngeTombeauJulienMedicisSanLorenzoFlorence",
       "link_types_contained": null
     },
     {
       "link_type": "appartient à l'ensemble",
-      "xml_id_work": "MichelAngeTombeauLaurentIIMedicis",
+      "xml_id_work": "MichelAngeTombeauLaurentIIMedicisSanLorenzoFlorence",
       "link_types_contained": null
     }
   ],
