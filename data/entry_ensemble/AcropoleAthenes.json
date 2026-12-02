@@ -55,12 +55,12 @@
   "contains_works": [
     {
       "link_type": "appartient à l'ensemble",
-      "xml_id_work": "ParthenonAthenes",
+      "xml_id_work": "PhidiasParthenonAthenes",
       "link_types_contained": null
     },
     {
       "link_type": "appartient à l'ensemble",
-      "xml_id_work": "TempleAthenaNikeAthenes",
+      "xml_id_work": "CallicratesTempleAthenaNikeAthenes",
       "link_types_contained": null
     },
     {

@@ -27,7 +27,7 @@
   "related_works": [
     {
       "link_type": "œuvre associée",
-      "xml_id_work": "RaphaelPalaOddi"
+      "xml_id_work": "RaphaelPalaOddiVatican"
     },
     {
       "link_type": "œuvre associée",
@@ -35,7 +35,7 @@
     },
     {
       "link_type": "œuvre associée",
-      "xml_id_work": "RaphaelAnnonciationOddi"
+      "xml_id_work": "RaphaelAnnonciationPalaOddiVatican"
     }
   ],
   "bibliography": [
