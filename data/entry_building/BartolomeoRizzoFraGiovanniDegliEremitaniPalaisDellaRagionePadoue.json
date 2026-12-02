@@ -1,11 +1,11 @@
 {
-  "id": "BartolomeoRizzoFraGiovanniDegliEremitaniPalaisDellaRagionePadoue",
+  "id": "BartolomeoRizzoGiovanniDegliEremitaniPalaisDellaRagionePadoue",
   "QID_wikidata": "https://www.wikidata.org/wiki/Q2517428",
   "entry_type": "building",
   "title": "Palazzo della Ragione à Padoue",
   "creator": [
     {
-      "xml_id": "FraGiovanniDegliEremitani",
+      "xml_id": "GiovanniDegliEremitani",
       "role": "architecte"
     },
     {
