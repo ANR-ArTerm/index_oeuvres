@@ -1,11 +1,11 @@
 {
-  "id": "MeodelCaprinoCathedraleSaintJeanBaptisteTurin",
+  "id": "AmedeoDiFrancescoDaSettignanoCathedraleSaintJeanBaptisteTurin",
   "QID_wikidata": "https://www.wikidata.org/wiki/Q958699",
   "entry_type": "building",
   "title": "Cathédrale Saint-Jean-Baptiste de Turin",
   "creator": [
     {
-      "xml_id": "MeodelCaprino",
+      "xml_id": "AmedeoDiFrancescoDaSettignano",
       "role": "architecte"
     }
   ],
