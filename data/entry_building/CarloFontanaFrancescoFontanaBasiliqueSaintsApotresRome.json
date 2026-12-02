@@ -17,7 +17,11 @@
       "role": "architecte"
     },
     {
-      "xml_id": " NicolaMichetti",
+      "xml_id": "NicolaMichetti",
+      "role": "architecte"
+    }, 
+    {
+      "xml_id": "BaccioPontelli",
       "role": "architecte"
     }
   ],
