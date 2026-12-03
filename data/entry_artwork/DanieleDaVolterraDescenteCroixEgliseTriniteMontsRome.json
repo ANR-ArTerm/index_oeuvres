@@ -1,0 +1,51 @@
+{
+  "id": "DanieleDaVolterraDescenteCroixEgliseTriniteMontsRome",
+  "QID_wikidata": "https://www.wikidata.org/wiki/Q140161127",
+  "entry_type": "artwork",
+  "title": "Descente de croix",
+  "creator": [
+    {
+      "xml_id": "DanieleDaVolterra",
+      "role": "peintre"
+    }
+  ],
+  "dateCreated": {
+    "startYear": 1541,
+    "endYear": 1541,
+    "text": "1541"
+  },
+  "location": {
+    "type": "holding_institution",
+    "institution": {
+      "name": "Église de la Trinité des Monts",
+      "country": "Italie",
+      "place": "Rome",
+      "inventory_number": "",
+      "url": ""
+    }
+  },
+  "related_works": [],
+  "bibliography": [],
+  "illustrations": [
+    {
+      "id": 0,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Deposition_by_Daniele_da_Volterra_-_Trinit%C3%A0_dei_Monti_-_Rome%2C_Italy_-_DSC04534.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "storage": "online",
+      "copyright": "Wikimedia Commons, Public domain, Daderot (https://commons.wikimedia.org/wiki/File:Deposition_by_Daniele_da_Volterra_-_Trinit%C3%A0_dei_Monti_-_Rome,_Italy_-_DSC04534.jpg)",
+      "caption": ""
+    }
+  ],
+  "description": "",
+  "commentary": "",
+  "history": [
+    {
+      "date": "2026-12-03T17:59:47.601867",
+      "type": "created",
+      "author": "Carla"
+    }
+  ],
+  "status_entry": 0,
+  "typology": "Peinture",
+  "materialsAndTechniques": "fresque",
+  "contained_by_ensemble": {}
+}
