@@ -1,0 +1,60 @@
+{
+  "id": "CharlesAlphonseDuFresnoyViergeMBAAgen",
+  "QID_wikidata": "https://www.wikidata.org/wiki/Q121071421",
+  "entry_type": "artwork",
+  "title": "Vierge à l'Enfant endormi",
+  "creator": [
+    {
+      "xml_id": "PhilippeDeChampaigne",
+      "role": "peintre"
+    },
+    {
+      "xml_id": "CharlesAlphonseDuFresnoy",
+      "role": "peintre"
+    }
+  ],
+  "dateCreated": {
+    "startYear": 1654,
+    "endYear": 1654,
+    "text": "1654"
+  },
+  "location": {
+    "type": "holding_institution",
+    "institution": {
+      "name": "Musée des Beaux-Arts d'Agen",
+      "country": "France",
+      "place": "Agen",
+      "inventory_number": "81.1.1",
+      "url": ""
+    }
+  },
+  "related_works": [],
+  "bibliography": [
+    {
+      "zotero_key": "laveissiereTableauxDhistoiresRetrouves1996",
+      "location": "p. 54"
+    }
+  ],
+  "illustrations": [
+    {
+      "id": 0,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/%28Agen%29_Vierge_et_l%27Enfant_J%C3%A9sus_endormi_80x60_-_Charles-Alphonse_Dufresnoy_ou_Philippe_de_Champaigne_-_Mus%C3%A9e_des_Beaux-Arts_d%27Agen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "storage": "online",
+      "copyright": "Wikimedia Commons, Public domain, Archaeodontosaurus (https://commons.wikimedia.org/wiki/File:(Agen)_Vierge_et_l%27Enfant_J%C3%A9sus_endormi_80x60_-_Charles-Alphonse_Dufresnoy_ou_Philippe_de_Champaigne_-_Mus%C3%A9e_des_Beaux-Arts_d%27Agen.jpg?lang=fr)",
+      "caption": ""
+    }
+  ],
+  "description": "L'identification du créateur est incertaine, on l'attribut à la fois à Philippe de Champaigne et à Charles Alphonse Du Fresnoy.",
+  "commentary": "",
+  "history": [
+    {
+      "date": "2026-12-03T13:28:38.242374",
+      "type": "created",
+      "author": "Carla"
+    }
+  ],
+  "status_entry": 0,
+  "typology": "Peinture",
+  "materialsAndTechniques": "huile sur toile",
+  "contained_by_ensemble": {}
+}
