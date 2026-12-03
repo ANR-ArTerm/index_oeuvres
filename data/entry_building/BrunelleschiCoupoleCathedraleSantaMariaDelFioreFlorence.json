@@ -1,0 +1,51 @@
+{
+  "id": "BrunelleschiCoupoleCathedraleSantaMariaDelFioreFlorence",
+  "QID_wikidata": "https://www.wikidata.org/wiki/Q3699556",
+  "entry_type": "building",
+  "title": "Coupole de Santa Maria del Fiore",
+  "creator": [
+    {
+      "xml_id": "Brunelleschi",
+      "role": "architecte"
+    }
+  ],
+  "dateCreated": {
+    "startYear": 1420,
+    "endYear": 1420,
+    "text": "1420"
+  },
+  "location": {
+    "type": "place",
+    "place": {
+      "city": "Florence",
+      "country": "Italie",
+      "coordinates": {
+        "latitude": 43.7727,
+        "longitude": 11.255817
+      }
+    }
+  },
+  "related_works": [],
+  "bibliography": [],
+  "illustrations": [
+    {
+      "id": 0,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Cupola_di_santa_maria_del_fiore_dal_campanile_di_giotto%2C_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "storage": "online",
+      "copyright": "Wikimedia Commons, CC BY 2.5, Sailko (https://commons.wikimedia.org/wiki/File:Cupola_di_santa_maria_del_fiore_dal_campanile_di_giotto,_01.JPG?lang=fr)",
+      "caption": ""
+    }
+  ],
+  "description": "",
+  "commentary": "",
+  "history": [
+    {
+      "date": "2026-12-03T15:52:22.348605",
+      "type": "created",
+      "author": "Carla"
+    }
+  ],
+  "status_entry": 0,
+  "typology": "coupole",
+  "contained_by_ensemble": {}
+}
