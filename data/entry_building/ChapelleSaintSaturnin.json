@@ -1,0 +1,38 @@
+{
+  "id": "ChapelleSaintSaturnin",
+  "QID_wikidata": "",
+  "entry_type": "building",
+  "title": "Chapelle Saint-Saturnin château de Fontainebleau",
+  "creator": [],
+  "dateCreated": {
+    "startYear": null,
+    "endYear": null,
+    "text": ""
+  },
+  "location": {
+    "type": "place",
+    "place": {
+      "city": null,
+      "country": null,
+      "coordinates": {
+        "latitude": "",
+        "longitude": ""
+      }
+    }
+  },
+  "related_works": [],
+  "bibliography": [],
+  "illustrations": [],
+  "description": "Il s'agit d'une chapelle double : avec une partie basse et une partie haute, qui abritait chacune un autel différent. ",
+  "commentary": "",
+  "history": [
+    {
+      "date": "2026-12-03T12:42:49.294339",
+      "type": "created",
+      "author": "Carla"
+    }
+  ],
+  "status_entry": 0,
+  "typology": "Chapelle",
+  "contained_by_ensemble": {}
+}
