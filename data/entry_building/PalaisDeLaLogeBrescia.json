@@ -1,14 +1,9 @@
 {
-  "id": "BramantePalaisDeLaLogeBrescia",
+  "id": "PalaisDeLaLogeBrescia",
   "QID_wikidata": "https://www.wikidata.org/wiki/Q3891454",
   "entry_type": "building",
   "title": "Palais de la Loge Brescia",
-  "creator": [
-    {
-      "xml_id": "Bramante",
-      "role": "architecte"
-    }
-  ],
+  "creator": [],
   "dateCreated": {
     "startYear": 1492,
     "endYear": 1574,
@@ -58,6 +53,11 @@
       "date": "2026-07-27T16:22:52.405788",
       "type": "modified",
       "author": "Elisa"
+    },
+    {
+      "date": "2026-12-03T11:10:57.613401",
+      "type": "modified",
+      "author": "Nicolo"
     }
   ],
   "typology": "BasiliqueCivile",
