@@ -1,0 +1,38 @@
+{
+  "id": "CouventDesDamesBenedictinesOuFillesDuCalvaireRueVaugirardParis",
+  "QID_wikidata": "",
+  "entry_type": "building",
+  "title": "Couvent des Dames Bénédictines ou Filles du Calvaire, rue Vaugirard",
+  "creator": [],
+  "dateCreated": {
+    "startYear": 1622,
+    "endYear": 1630,
+    "text": "1622-1630"
+  },
+  "location": {
+    "type": "unlocated"
+  },
+  "related_works": [],
+  "bibliography": [],
+  "illustrations": [
+    {
+      "id": 0,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Petit-luxembourg-autel-chapelle.jpg?utm_source=www.wikidata.org&utm_campaign=imageinfo&utm_content=original",
+      "storage": "online",
+      "copyright": "Wikimedia Commons, CC BY-SA 4.0, Nitot (https://commons.wikimedia.org/wiki/File:Petit-luxembourg-autel-chapelle.jpg)",
+      "caption": "Illustration de la chapelle de la Reine. "
+    }
+  ],
+  "description": "En 1840, l’architecte Alphonse de Gisors démolit les bâtiments du couvent à l’exception du cloître et de la chapelle privée de la reine, intégrée au palais du Luxembourg, actuel Sénat. ",
+  "commentary": "",
+  "history": [
+    {
+      "date": "2026-12-03T17:43:18.876133",
+      "type": "created",
+      "author": "Carla"
+    }
+  ],
+  "status_entry": 0,
+  "typology": "monument imaginaire ou disparu",
+  "contained_by_ensemble": {}
+}
