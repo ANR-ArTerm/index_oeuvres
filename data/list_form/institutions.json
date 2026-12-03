@@ -722,5 +722,9 @@
   {
     "institution": "Musée des Beaux-Arts d'Agen",
     "country": "France"
+  },
+  {
+    "institution": "Église de la Trinité des Monts",
+    "country": null
   }
 ]
