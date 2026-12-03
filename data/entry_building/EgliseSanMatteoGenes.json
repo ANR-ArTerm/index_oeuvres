@@ -1,0 +1,55 @@
+{
+  "id": "EgliseSanMatteoGenes",
+  "QID_wikidata": "https://www.wikidata.org/wiki/Q3671154",
+  "entry_type": "building",
+  "title": "Église Saint-Matthieu de Gênes",
+  "creator": [
+    {
+      "xml_id": "GiovanniAngeloMontorsoli",
+      "role": "architecte"
+    },
+    {
+      "xml_id": "GiovanniBattistaCastello",
+      "role": "architecte"
+    }
+  ],
+  "dateCreated": {
+    "startYear": 1125,
+    "endYear": 1125,
+    "text": "1125"
+  },
+  "location": {
+    "type": "place",
+    "place": {
+      "city": "Genes",
+      "country": "Italie",
+      "coordinates": {
+        "latitude": 44.40822222,
+        "longitude": 8.93302778
+      }
+    }
+  },
+  "related_works": [],
+  "bibliography": [],
+  "illustrations": [
+    {
+      "id": 0,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Genova_Chiesa_di_San_Matteo_Esterno_Facciata_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "storage": "online",
+      "copyright": "Wikimedia Commons, CC BY-SA 4.0, Zairon (https://commons.wikimedia.org/wiki/File:Genova_Chiesa_di_San_Matteo_Esterno_Facciata_3.jpg?lang=fr)",
+      "caption": ""
+    }
+  ],
+  "description": "",
+  "commentary": "",
+  "history": [
+    {
+      "date": "2026-12-03T16:50:51.580974",
+      "type": "created",
+      "author": "Carla"
+    }
+  ],
+  "status_entry": 0,
+  "typology": "église",
+  "contained_by_ensemble": {}
+}
