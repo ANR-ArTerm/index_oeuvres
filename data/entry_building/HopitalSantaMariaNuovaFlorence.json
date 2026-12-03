@@ -1,0 +1,55 @@
+{
+  "id": "HopitalSantaMariaNuovaFlorence",
+  "QID_wikidata": "https://www.wikidata.org/wiki/Q913148",
+  "entry_type": "building",
+  "title": "Hôpital Santa Maria Nuova",
+  "creator": [
+    {
+      "xml_id": "BernardoBuontalenti",
+      "role": "architecte"
+    },
+    {
+      "xml_id": "GiulioParigi",
+      "role": "architecte"
+    }
+  ],
+  "dateCreated": {
+    "startYear": 1288,
+    "endYear": 1288,
+    "text": "1288"
+  },
+  "location": {
+    "type": "place",
+    "place": {
+      "city": "Florence",
+      "country": "Italie",
+      "coordinates": {
+        "latitude": 43.773408333,
+        "longitude": 11.259894444
+      }
+    }
+  },
+  "related_works": [],
+  "bibliography": [],
+  "illustrations": [
+    {
+      "id": 0,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Ospedale_di_santa_maria_nuova%2C_porticato_%285%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "storage": "online",
+      "copyright": "Wikimedia Commons, CC BY-SA 4.0, Mongolo1984 (https://commons.wikimedia.org/wiki/File:Ospedale_di_santa_maria_nuova,_porticato_(5).JPG?lang=fr)",
+      "caption": ""
+    }
+  ],
+  "description": "",
+  "commentary": "",
+  "history": [
+    {
+      "date": "2026-12-03T16:03:53.444742",
+      "type": "created",
+      "author": "Carla"
+    }
+  ],
+  "status_entry": 0,
+  "typology": "Hopital",
+  "contained_by_ensemble": {}
+}
