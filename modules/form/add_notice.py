@@ -26,8 +26,6 @@ import time
 import uuid
 from datetime import datetime
 from email.utils import parsedate_to_datetime
-from urllib.error import HTTPError
-
 import requests
 import streamlit as st
 
@@ -199,15 +197,11 @@ def _render_wikidata_retry_timer():
 
 
 def _http_status(error):
-    """Renvoie (code, en-têtes) pour les deux familles d'exceptions HTTP.
-
-    - `requests.HTTPError` (artwork_queries.py) : `.response.status_code`
-    - `urllib.error.HTTPError` (SPARQLWrapper, donc queries.py) : `.code`
-    """
+    """Renvoie le code HTTP et les en-têtes d'une erreur requests."""
     response = getattr(error, "response", None)
     if response is not None:
         return response.status_code, response.headers
-    return getattr(error, "code", None), getattr(error, "headers", None)
+    return None, None
 
 
 def _retry_delay(headers) -> float:
@@ -458,7 +452,7 @@ def _run_wikidata_search(notice, entry_type, xml_id):
 
     try:
         data = _fetch_wikidata(entry_type, qid)
-    except (HTTPError, requests.HTTPError) as error:
+    except requests.HTTPError as error:
         status, headers = _http_status(error)
         if status == 429:
             _start_wikidata_cooldown(headers)

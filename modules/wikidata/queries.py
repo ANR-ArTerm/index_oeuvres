@@ -1,5 +1,4 @@
-from SPARQLWrapper import SPARQLWrapper, JSON
-import csv
+import requests
 from urllib.parse import quote
 
 from modules.wikidata.data_treatment import extract_wikidata_id, get_first_or_none, parse_group_concat, get_first_and_last_year
@@ -15,8 +14,6 @@ def get_monument_data(url):
     
     if not qid:
         raise ValueError("QID Wikidata invalide")
-
-    sparql = SPARQLWrapper("https://query.wikidata.org/sparql")
 
     query = f"""
     SELECT
@@ -52,9 +49,17 @@ def get_monument_data(url):
     GROUP BY ?item
     """
 
-    sparql.setQuery(query)
-    sparql.setReturnFormat(JSON)
-    results = sparql.query().convert()
+    response = requests.get(
+        "https://query.wikidata.org/sparql",
+        params={"query": query, "format": "json"},
+        headers={
+            "Accept": "application/sparql-results+json",
+            "User-Agent": "SIFON-artwork-catalog/1.0",
+        },
+        timeout=30,
+    )
+    response.raise_for_status()
+    results = response.json()
 
     bindings = results["results"]["bindings"]
     if not bindings:
