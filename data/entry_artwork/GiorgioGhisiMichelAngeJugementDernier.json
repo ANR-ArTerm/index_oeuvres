@@ -1,0 +1,40 @@
+{
+  "id": "GiorgioGhisiMichelAngeJugementDernier",
+  "QID_wikidata": "",
+  "entry_type": "artwork",
+  "title": "Jugement dernier",
+  "creator": [
+    {
+      "xml_id": "GiorgioGhisi",
+      "role": "graveur"
+    },
+    {
+      "xml_id": "MichelAnge",
+      "role": "auteur du modèle"
+    }
+  ],
+  "dateCreated": {
+    "startYear": 1545,
+    "endYear": 1545,
+    "text": "1545"
+  },
+  "location": {
+    "type": "multiple_locations"
+  },
+  "related_works": [],
+  "bibliography": [],
+  "illustrations": [],
+  "description": "pour les illustrations : https://www.mfab.hu/artworks/17743/ ou https://pop.culture.gouv.fr/notice/joconde/03070003863",
+  "commentary": "",
+  "history": [
+    {
+      "date": "2026-12-08T15:40:24.673917",
+      "type": "created",
+      "author": "Carla"
+    }
+  ],
+  "status_entry": 0,
+  "typology": "Estampe",
+  "materialsAndTechniques": "gravure",
+  "contained_by_ensemble": {}
+}
