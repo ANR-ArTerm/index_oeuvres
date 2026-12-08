@@ -1,0 +1,35 @@
+{
+  "id": "JacquesBlanchardGalerieBasseHotelBullionParis",
+  "QID_wikidata": "",
+  "entry_type": "ensemble",
+  "title": "Galerie basse de l'hôtel Bullion ",
+  "creator": [
+    {
+      "xml_id": "JacquesBlanchard",
+      "role": "peintre"
+    }
+  ],
+  "dateCreated": {
+    "startYear": 1634,
+    "endYear": 1634,
+    "text": "1634"
+  },
+  "location": {
+    "type": "unlocated"
+  },
+  "related_works": [],
+  "bibliography": [],
+  "illustrations": [],
+  "description": "L'ensemble disparut dès le XVIIIe siècle, lorsque l'hôtel fut transformé en loge maçonnique et en salle de ventes aux enchères. Une partie des peintures fut détachée.",
+  "commentary": "",
+  "history": [
+    {
+      "date": "2026-12-08T16:24:43.972730",
+      "type": "created",
+      "author": "Carla"
+    }
+  ],
+  "status_entry": 0,
+  "typology": "ensemble décoratif",
+  "contains_works": []
+}
