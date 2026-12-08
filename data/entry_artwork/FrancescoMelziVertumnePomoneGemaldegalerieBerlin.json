@@ -1,0 +1,51 @@
+{
+  "id": "FrancescoMelziVertumnePomoneGemaldegalerieBerlin",
+  "QID_wikidata": "https://www.wikidata.org/wiki/Q55085146",
+  "entry_type": "artwork",
+  "title": "Vertumne et Pomone",
+  "creator": [
+    {
+      "xml_id": "FrancescoMelzi",
+      "role": "peintre"
+    }
+  ],
+  "dateCreated": {
+    "startYear": 1523,
+    "endYear": 1523,
+    "text": "1523"
+  },
+  "location": {
+    "type": "holding_institution",
+    "institution": {
+      "name": "Gemäldegalerie",
+      "country": "Allemagne",
+      "place": null,
+      "inventory_number": "222",
+      "url": ""
+    }
+  },
+  "related_works": [],
+  "bibliography": [],
+  "illustrations": [
+    {
+      "id": 0,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Francesco_Melzi_%281493_-_1570%29_-_Vertumnus_and_Pomona_-_222_-_Gem%C3%A4ldegalerie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "storage": "online",
+      "copyright": "Wikimedia Commons, Public domain, BotMultichillT (https://commons.wikimedia.org/wiki/File:Francesco_Melzi_(1493_-_1570)_-_Vertumnus_and_Pomona_-_222_-_Gem%C3%A4ldegalerie.jpg?lang=fr)",
+      "caption": ""
+    }
+  ],
+  "description": "",
+  "commentary": "",
+  "history": [
+    {
+      "date": "2026-12-08T18:52:28.981757",
+      "type": "created",
+      "author": "Carla"
+    }
+  ],
+  "status_entry": 0,
+  "typology": "Peinture",
+  "materialsAndTechniques": "huile sur bois",
+  "contained_by_ensemble": {}
+}
