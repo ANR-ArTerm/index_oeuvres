@@ -1,0 +1,48 @@
+{
+  "id": "EneaVicoConversionPaul",
+  "QID_wikidata": "https://www.wikidata.org/wiki/Q118592352",
+  "entry_type": "artwork",
+  "title": "Conversion de saint Paul",
+  "creator": [
+    {
+      "xml_id": "FrancescoSalviati",
+      "role": "auteur du modèle"
+    },
+    {
+      "xml_id": "EneaVico",
+      "role": "graveur"
+    }
+  ],
+  "dateCreated": {
+    "startYear": 1545,
+    "endYear": 1545,
+    "text": "1545"
+  },
+  "location": {
+    "type": "multiple_locations"
+  },
+  "related_works": [],
+  "bibliography": [],
+  "illustrations": [
+    {
+      "id": 0,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Enea_vico%2C_conversione_di_saulo%2C_1545%2C_bulino%2C_stato_I_%28chiari%2C_fondaz-bibl._morcelli_e_pinacoteca_repossi%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "storage": "online",
+      "copyright": "Wikimedia Commons, CC BY 3.0, Sailko (https://commons.wikimedia.org/wiki/File:Enea_vico,_conversione_di_saulo,_1545,_bulino,_stato_I_(chiari,_fondaz-bibl._morcelli_e_pinacoteca_repossi).jpg?lang=fr)",
+      "caption": ""
+    }
+  ],
+  "description": "",
+  "commentary": "",
+  "history": [
+    {
+      "date": "2026-12-08T14:34:46.927846",
+      "type": "created",
+      "author": "Carla"
+    }
+  ],
+  "status_entry": 0,
+  "typology": "Estampe",
+  "materialsAndTechniques": "gravure",
+  "contained_by_ensemble": {}
+}
