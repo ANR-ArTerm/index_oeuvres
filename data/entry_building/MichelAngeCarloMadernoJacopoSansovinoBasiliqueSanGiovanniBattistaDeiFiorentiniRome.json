@@ -1,0 +1,75 @@
+{
+  "id": "MichelAngeCarloMadernoJacopoSansovinoBasiliqueSanGiovanniBattistaDeiFiorentiniRome",
+  "QID_wikidata": "https://www.wikidata.org/wiki/Q1629700",
+  "entry_type": "building",
+  "title": "Basilique San Giovanni Battista dei Fiorentini",
+  "creator": [
+    {
+      "xml_id": "JacopoSansovino",
+      "role": "architecte"
+    },
+    {
+      "xml_id": "AntonioDaSangalloIlGiovane",
+      "role": "architecte"
+    },
+    {
+      "xml_id": "MichelAnge",
+      "role": "architecte"
+    },
+    {
+      "xml_id": "CarloMaderno",
+      "role": "architecte"
+    },
+    {
+      "xml_id": "PierreDeCortone",
+      "role": "architecte"
+    },
+    {
+      "xml_id": "FrancescoBorromini",
+      "role": "architecte"
+    },
+    {
+      "xml_id": "AlessandroGalilei",
+      "role": "architecte"
+    }
+  ],
+  "dateCreated": {
+    "startYear": 1523,
+    "endYear": 1523,
+    "text": "1523"
+  },
+  "location": {
+    "type": "place",
+    "place": {
+      "city": "Rome",
+      "country": "italie",
+      "coordinates": {
+        "latitude": 41.8995,
+        "longitude": 12.46487
+      }
+    }
+  },
+  "related_works": [],
+  "bibliography": [],
+  "illustrations": [
+    {
+      "id": 0,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/San_Giovanni_dei_Fiorentini_%28Roma%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "storage": "online",
+      "copyright": "Wikimedia Commons, CC BY-SA 4.0, Peter1936F (https://commons.wikimedia.org/wiki/File:San_Giovanni_dei_Fiorentini_(Roma).jpg?lang=fr)",
+      "caption": ""
+    }
+  ],
+  "description": "",
+  "commentary": "",
+  "history": [
+    {
+      "date": "2026-12-09T10:24:05.643323",
+      "type": "created",
+      "author": "Carla"
+    }
+  ],
+  "status_entry": 0,
+  "typology": "église",
+  "contained_by_ensemble": {}
+}
