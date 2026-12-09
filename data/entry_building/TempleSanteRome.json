@@ -38,7 +38,7 @@
     }
   ],
   "illustrations": [],
-  "description": "Le temple fut érigé à la demande du consul Gaius Junius Bubulcus et décoré par ",
+  "description": "Le temple fut érigé à la demande du consul Gaius Junius Bubulcus et décoré par Gaius Fabius Pictor.\n",
   "commentary": "",
   "history": [
     {
@@ -68,6 +68,11 @@
     },
     {
       "date": "2026-12-09T11:45:09.409936",
+      "type": "modified",
+      "author": "Carla"
+    },
+    {
+      "date": "2026-12-09T11:45:20.735895",
       "type": "modified",
       "author": "Carla"
     }
