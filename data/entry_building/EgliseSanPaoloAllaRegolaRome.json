@@ -1,0 +1,46 @@
+{
+  "id": "EgliseSanPaoloAllaRegolaRome",
+  "QID_wikidata": "https://www.wikidata.org/wiki/Q3585374",
+  "entry_type": "building",
+  "title": "Église San Paolo alla Regola",
+  "creator": [],
+  "dateCreated": {
+    "startYear": 300,
+    "endYear": 1721,
+    "text": "Entre le IVe et 1721"
+  },
+  "location": {
+    "type": "place",
+    "place": {
+      "city": "Rome",
+      "country": "Italie",
+      "coordinates": {
+        "latitude": 41.893088809,
+        "longitude": 12.473583583
+      }
+    }
+  },
+  "related_works": [],
+  "bibliography": [],
+  "illustrations": [
+    {
+      "id": 0,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/San_Paolo_alla_Regola_%28Rome%29_-_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "storage": "online",
+      "copyright": "Wikimedia Commons, CC BY-SA 4.0, Livioandronico2013 (https://commons.wikimedia.org/wiki/File:San_Paolo_alla_Regola_(Rome)_-_interior.jpg?lang=fr)",
+      "caption": ""
+    }
+  ],
+  "description": "",
+  "commentary": "",
+  "history": [
+    {
+      "date": "2026-12-09T12:26:01.469562",
+      "type": "created",
+      "author": "Carla"
+    }
+  ],
+  "status_entry": 0,
+  "typology": "église",
+  "contained_by_ensemble": {}
+}
