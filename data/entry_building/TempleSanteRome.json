@@ -2,13 +2,8 @@
   "id": "TempleSanteRome",
   "QID_wikidata": "https://www.wikidata.org/wiki/Q3983215",
   "entry_type": "building",
-  "title": "Temple de la Santé",
-  "creator": [
-    {
-      "xml_id": null,
-      "role": "architecte"
-    }
-  ],
+  "title": "Temple de la Santé ou temple de Salus, déesse du salut.",
+  "creator": [],
   "dateCreated": {
     "startYear": 306,
     "endYear": 303,
@@ -25,12 +20,7 @@
       }
     }
   },
-  "related_works": [
-    {
-      "link_type": "appartient au même ensemble",
-      "xml_id_work": null
-    }
-  ],
+  "related_works": [],
   "bibliography": [
     {
       "zotero_key": "platnerTopographicalDictionaryAncient2015",
@@ -38,7 +28,7 @@
     }
   ],
   "illustrations": [],
-  "description": "",
+  "description": "Le temple fut érigé à la demande du consul Gaius Junius Bubulcus et décoré par Gaius Fabius Pictor.\n",
   "commentary": "",
   "history": [
     {
@@ -65,6 +55,21 @@
       "date": "2026-07-21T15:40:38.359074",
       "type": "modified",
       "author": "Elisa"
+    },
+    {
+      "date": "2026-12-09T11:45:09.409936",
+      "type": "modified",
+      "author": "Carla"
+    },
+    {
+      "date": "2026-12-09T11:45:20.735895",
+      "type": "modified",
+      "author": "Carla"
+    },
+    {
+      "date": "2026-12-09T11:45:51.323881",
+      "type": "modified",
+      "author": "Carla"
     }
   ],
   "typology": "Temple",

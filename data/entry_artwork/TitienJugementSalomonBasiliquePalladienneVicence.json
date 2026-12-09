@@ -1,0 +1,36 @@
+{
+  "id": "TitienJugementSalomonBasiliquePalladienneVicence",
+  "QID_wikidata": "",
+  "entry_type": "artwork",
+  "title": "Fresque du Jugement de Salomon",
+  "creator": [
+    {
+      "xml_id": "Titien",
+      "role": "peintre"
+    }
+  ],
+  "dateCreated": {
+    "startYear": 1508,
+    "endYear": 1514,
+    "text": "Vers 1508"
+  },
+  "location": {
+    "type": "unlocated"
+  },
+  "related_works": [],
+  "bibliography": [],
+  "illustrations": [],
+  "description": "La fresque est aujourd'hui perdue. Elle fut détruite lors de la restauration par Andrea Palladio à partir de 1545.",
+  "commentary": "",
+  "history": [
+    {
+      "date": "2026-12-09T11:01:23.917624",
+      "type": "created",
+      "author": "Carla"
+    }
+  ],
+  "status_entry": 0,
+  "typology": "Œuvre imaginaire ou disparue",
+  "materialsAndTechniques": "fresque",
+  "contained_by_ensemble": {}
+}
