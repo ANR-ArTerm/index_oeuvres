@@ -1,0 +1,46 @@
+{
+  "id": "PalazzoGrimaniDiSantaMariaFormosaVenise",
+  "QID_wikidata": "https://www.wikidata.org/wiki/Q2898082",
+  "entry_type": "building",
+  "title": "Palais Grimani di Santa Maria Formosa",
+  "creator": [],
+  "dateCreated": {
+    "startYear": 1558,
+    "endYear": 1558,
+    "text": "1558"
+  },
+  "location": {
+    "type": "place",
+    "place": {
+      "city": "Venise",
+      "country": "Italie",
+      "coordinates": {
+        "latitude": 45.43707,
+        "longitude": 12.342447
+      }
+    }
+  },
+  "related_works": [],
+  "bibliography": [],
+  "illustrations": [
+    {
+      "id": 0,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Palazzo_grimani_di_s.m._formosa%2C_ingresso_attr._al_sanmichelio_con_tre_busti_romani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "storage": "online",
+      "copyright": "Wikimedia Commons, CC BY-SA 4.0, Sailko (https://commons.wikimedia.org/wiki/File:Palazzo_grimani_di_s.m._formosa,_ingresso_attr._al_sanmichelio_con_tre_busti_romani.jpg?lang=fr)",
+      "caption": ""
+    }
+  ],
+  "description": "",
+  "commentary": "",
+  "history": [
+    {
+      "date": "2026-12-09T11:12:29.246281",
+      "type": "created",
+      "author": "Carla"
+    }
+  ],
+  "status_entry": 0,
+  "typology": "Palais",
+  "contained_by_ensemble": {}
+}
