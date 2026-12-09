@@ -1,0 +1,46 @@
+{
+  "id": "AbbayeSaintMartinEsAiresDeTroyes",
+  "QID_wikidata": "https://www.wikidata.org/wiki/Q19421804",
+  "entry_type": "building",
+  "title": "Abbaye Saint-Martin-ès-Aires de Troyes",
+  "creator": [],
+  "dateCreated": {
+    "startYear": 800,
+    "endYear": 1875,
+    "text": "Entre le IXe et le XIXe siècle"
+  },
+  "location": {
+    "type": "place",
+    "place": {
+      "city": "Troyes",
+      "country": "France",
+      "coordinates": {
+        "latitude": 48.302159,
+        "longitude": 4.085037
+      }
+    }
+  },
+  "related_works": [],
+  "bibliography": [],
+  "illustrations": [
+    {
+      "id": 0,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Troyes_St.Martin-%C3%A8s-Aires.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "storage": "online",
+      "copyright": "Wikimedia Commons, CC BY-SA 3.0, Javelefran (https://commons.wikimedia.org/wiki/File:Troyes_St.Martin-%C3%A8s-Aires.jpg?lang=fr)",
+      "caption": ""
+    }
+  ],
+  "description": "",
+  "commentary": "",
+  "history": [
+    {
+      "date": "2026-12-09T11:25:59.786141",
+      "type": "created",
+      "author": "Carla"
+    }
+  ],
+  "status_entry": 0,
+  "typology": "abbaye",
+  "contained_by_ensemble": {}
+}
