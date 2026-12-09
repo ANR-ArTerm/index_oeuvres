@@ -1,0 +1,46 @@
+{
+  "id": "EgliseSaintNicolasDuChardonnetParis",
+  "QID_wikidata": "https://www.wikidata.org/wiki/Q1577630",
+  "entry_type": "building",
+  "title": "Église Saint-Nicolas-du-Chardonnet",
+  "creator": [],
+  "dateCreated": {
+    "startYear": 1656,
+    "endYear": 1937,
+    "text": "Entre 1656 et 1763 puis 1937"
+  },
+  "location": {
+    "type": "place",
+    "place": {
+      "city": "Paris",
+      "country": "France",
+      "coordinates": {
+        "latitude": 48.849166666,
+        "longitude": 2.350277777
+      }
+    }
+  },
+  "related_works": [],
+  "bibliography": [],
+  "illustrations": [
+    {
+      "id": 0,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Facade_Saint-Nicolas-du-Chardonnet_Paris.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "storage": "online",
+      "copyright": "Wikimedia Commons, Public domain, Jastrow (https://commons.wikimedia.org/wiki/File:Facade_Saint-Nicolas-du-Chardonnet_Paris.jpg?lang=fr)",
+      "caption": ""
+    }
+  ],
+  "description": "",
+  "commentary": "",
+  "history": [
+    {
+      "date": "2026-12-09T11:33:32.968312",
+      "type": "created",
+      "author": "Carla"
+    }
+  ],
+  "status_entry": 0,
+  "typology": "église",
+  "contained_by_ensemble": {}
+}
