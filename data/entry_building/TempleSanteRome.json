@@ -3,12 +3,7 @@
   "QID_wikidata": "https://www.wikidata.org/wiki/Q3983215",
   "entry_type": "building",
   "title": "Temple de la Santé ou temple de Salus, déesse du salut.",
-  "creator": [
-    {
-      "xml_id": null,
-      "role": "architecte"
-    }
-  ],
+  "creator": [],
   "dateCreated": {
     "startYear": 306,
     "endYear": 303,
@@ -25,12 +20,7 @@
       }
     }
   },
-  "related_works": [
-    {
-      "link_type": "appartient au même ensemble",
-      "xml_id_work": null
-    }
-  ],
+  "related_works": [],
   "bibliography": [
     {
       "zotero_key": "platnerTopographicalDictionaryAncient2015",
@@ -73,6 +63,11 @@
     },
     {
       "date": "2026-12-09T11:45:20.735895",
+      "type": "modified",
+      "author": "Carla"
+    },
+    {
+      "date": "2026-12-09T11:45:51.323881",
       "type": "modified",
       "author": "Carla"
     }
