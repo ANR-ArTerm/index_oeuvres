@@ -4,6 +4,7 @@ from pathlib import Path
 import json
 import os
 import xml.etree.ElementTree as ET
+from xml.sax.saxutils import quoteattr
 
 
 # =========================
@@ -17,6 +18,51 @@ TEI_NS = {"tei": "http://www.tei-c.org/ns/1.0"}
 TEI_NAMESPACE = TEI_NS["tei"]
 XML_ID_ATTRIBUTE = "{http://www.w3.org/XML/1998/namespace}id"
 ET.register_namespace("", TEI_NAMESPACE)
+
+
+def _write_index_xml(xml_path, root, wrapper_name, list_name, item_name):
+    """Écrit l'index TEI en gardant le namespace sur son élément descripteur."""
+    list_element = root.find(f".//tei:{list_name}", TEI_NS)
+    if list_element is None:
+        raise ValueError(f"{xml_path.name} ne contient pas de <{list_name}>")
+
+    lines = [
+        '<?xml version="1.0" encoding="utf-8"?>',
+        "<TEI>",
+        f'  <{wrapper_name} xmlns="{TEI_NAMESPACE}">',
+        f"    <{list_name}>",
+    ]
+
+    for item in list_element.findall(f"tei:{item_name}", TEI_NS):
+        attributes = []
+        for name, value in item.attrib.items():
+            attribute_name = "xml:id" if name == XML_ID_ATTRIBUTE else name
+            attributes.append(f"{attribute_name}={quoteattr(value)}")
+        serialized = ET.tostring(item, encoding="unicode", short_empty_elements=False)
+        opening_end = serialized.find(">")
+        closing_start = serialized.rfind(f"</{item_name}>")
+        content = serialized[opening_end + 1:closing_start]
+        attribute_text = " ".join(attributes)
+
+        if len(item) or item.text:
+            lines.append(f"      <{item_name} {attribute_text}>{content}</{item_name}>")
+        else:
+            lines.append(f"      <{item_name} {attribute_text} />")
+
+    lines.extend([
+        f"    </{list_name}>",
+        f"  </{wrapper_name}>",
+        "</TEI>",
+    ])
+
+    temporary_path = xml_path.with_suffix(xml_path.suffix + ".tmp")
+    try:
+        with open(temporary_path, "w", encoding="utf-8", newline="") as handle:
+            handle.write("\n".join(lines) + "\n")
+        ET.parse(temporary_path)
+        os.replace(temporary_path, xml_path)
+    finally:
+        temporary_path.unlink(missing_ok=True)
 
 
 def sync_person_ids():
@@ -100,14 +146,7 @@ def sync_person_ids():
     with open(JSON_PATH, "w", encoding="utf-8") as f:
         json.dump(updated_json, f, ensure_ascii=False, indent=2)
 
-    ET.indent(tree, space="  ")
-    temporary_path = XML_PATH.with_suffix(XML_PATH.suffix + ".tmp")
-    try:
-        tree.write(temporary_path, encoding="utf-8", xml_declaration=True)
-        ET.parse(temporary_path)
-        os.replace(temporary_path, XML_PATH)
-    finally:
-        temporary_path.unlink(missing_ok=True)
+    _write_index_xml(XML_PATH, root, "particDesc", "listPerson", "person")
 
     return new_json_ids, json_only_ids
 
@@ -192,13 +231,6 @@ def sync_place_ids():
     with open(JSON_PATH, "w", encoding="utf-8") as f:
         json.dump(updated_json, f, ensure_ascii=False, indent=2)
 
-    ET.indent(tree, space="  ")
-    temporary_path = XML_PATH.with_suffix(XML_PATH.suffix + ".tmp")
-    try:
-        tree.write(temporary_path, encoding="utf-8", xml_declaration=True)
-        ET.parse(temporary_path)
-        os.replace(temporary_path, XML_PATH)
-    finally:
-        temporary_path.unlink(missing_ok=True)
+    _write_index_xml(XML_PATH, root, "settingDesc", "listPlace", "place")
 
     return new_json_ids, json_only_ids
