@@ -1,0 +1,35 @@
+{
+  "id": "AtelierDeFontainebleauDitDAvonVasesBassinsADecorDeRustiquesFigulines",
+  "QID_wikidata": "",
+  "entry_type": "ensemble",
+  "title": "Vases et bassins à décor de rustiques figulines",
+  "creator": [
+    {
+      "xml_id": "AtelierDeFontainebleauDitDAvon",
+      "role": "Atelier"
+    }
+  ],
+  "dateCreated": {
+    "startYear": null,
+    "endYear": null,
+    "text": ""
+  },
+  "location": {
+    "type": "multiple_locations"
+  },
+  "related_works": [],
+  "bibliography": [],
+  "illustrations": [],
+  "description": "",
+  "commentary": "",
+  "history": [
+    {
+      "date": "2026-12-10T18:53:32.200183",
+      "type": "created",
+      "author": "Carla"
+    }
+  ],
+  "status_entry": 0,
+  "typology": "Ensemble de céramique",
+  "contains_works": []
+}
