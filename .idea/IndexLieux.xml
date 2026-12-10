@@ -366,7 +366,6 @@
         </location>
         <idno type="wikidata">Q38380</idno>
       </place>
-      <place xml:id="test" source="https://www.wikidata.org/wiki/Q134346"><placeName xml:lang="fra">Angoulême</placeName><placeName xml:lang="ita">Angoulême</placeName><location><country>France</country><geo>45.649444444444 0.15944444444444</geo></location><idno type="wikidata">Q134346</idno></place>
     <place xml:id="Arcueil" source="https://www.wikidata.org/wiki/Q467132">
         <placeName xml:lang="fra">Arcueil</placeName>
         <placeName xml:lang="ita">Arcueil</placeName>
