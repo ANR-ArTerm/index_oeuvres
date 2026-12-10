@@ -1,0 +1,51 @@
+{
+  "id": "MichelColombeSaintGeorgesCombattantLeDragonLouvre",
+  "QID_wikidata": "https://www.wikidata.org/wiki/Q87456676",
+  "entry_type": "artwork",
+  "title": "Saint Georges combattant le dragon",
+  "creator": [
+    {
+      "xml_id": "MichelColombe",
+      "role": "sculpteur"
+    }
+  ],
+  "dateCreated": {
+    "startYear": 1508,
+    "endYear": 1508,
+    "text": "1508"
+  },
+  "location": {
+    "type": "holding_institution",
+    "institution": {
+      "name": "Musée du Louvre",
+      "country": "France",
+      "place": "Paris",
+      "inventory_number": "MR 1645",
+      "url": ""
+    }
+  },
+  "related_works": [],
+  "bibliography": [],
+  "illustrations": [
+    {
+      "id": 0,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Saint_Georges_dragon_louvre_Michel_Colombe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "storage": "online",
+      "copyright": "Wikimedia Commons, Public domain, Jebulon (https://commons.wikimedia.org/wiki/File:Saint_Georges_dragon_louvre_Michel_Colombe.jpg?lang=fr)",
+      "caption": ""
+    }
+  ],
+  "description": "",
+  "commentary": "",
+  "history": [
+    {
+      "date": "2026-12-10T18:31:02.626123",
+      "type": "created",
+      "author": "Carla"
+    }
+  ],
+  "status_entry": 0,
+  "typology": "Sculpture",
+  "materialsAndTechniques": "Sculpture en marbre",
+  "contained_by_ensemble": {}
+}
