@@ -1,0 +1,51 @@
+{
+  "id": "LeonardoDaVinciJocondeNueMuseeCondeChantilly",
+  "QID_wikidata": "https://www.wikidata.org/wiki/Q41429446",
+  "entry_type": "artwork",
+  "title": "La Joconde nue ou Monna Vanna",
+  "creator": [
+    {
+      "xml_id": "LeonardoDaVinci",
+      "role": "peintre"
+    }
+  ],
+  "dateCreated": {
+    "startYear": 1514,
+    "endYear": 1516,
+    "text": "1514-1516"
+  },
+  "location": {
+    "type": "holding_institution",
+    "institution": {
+      "name": "Musée Condé",
+      "country": "France",
+      "place": "Chantilly",
+      "inventory_number": "DE 32",
+      "url": ""
+    }
+  },
+  "related_works": [],
+  "bibliography": [],
+  "illustrations": [
+    {
+      "id": 0,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Estudio_de_desnudo_para_la_Gioconda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "storage": "online",
+      "copyright": "Wikimedia Commons, Public domain, Shakko (https://commons.wikimedia.org/wiki/File:Estudio_de_desnudo_para_la_Gioconda.jpg?lang=fr)",
+      "caption": ""
+    }
+  ],
+  "description": "",
+  "commentary": "",
+  "history": [
+    {
+      "date": "2026-12-10T18:57:00.142429",
+      "type": "created",
+      "author": "Carla"
+    }
+  ],
+  "status_entry": 0,
+  "typology": "Dessin",
+  "materialsAndTechniques": "\t Dessin au charbon de bois avec rehauts de blanc sur une double feuille encollée",
+  "contained_by_ensemble": {}
+}
