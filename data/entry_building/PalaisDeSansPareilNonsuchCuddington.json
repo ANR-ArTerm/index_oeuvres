@@ -1,0 +1,38 @@
+{
+  "id": "PalaisDeSansPareilNonsuchCuddington",
+  "QID_wikidata": "https://www.wikidata.org/wiki/Q769182",
+  "entry_type": "building",
+  "title": "Palais de Sans-Pareil ou Nonsuch",
+  "creator": [],
+  "dateCreated": {
+    "startYear": 1538,
+    "endYear": 1562,
+    "text": "1538-1562"
+  },
+  "location": {
+    "type": "unlocated"
+  },
+  "related_works": [],
+  "bibliography": [],
+  "illustrations": [
+    {
+      "id": 0,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Nonsuch_Palace_-_Joris_Hoefnagel_1568.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "storage": "online",
+      "copyright": "Wikimedia Commons, Public domain, Primaler (https://commons.wikimedia.org/wiki/File:Nonsuch_Palace_-_Joris_Hoefnagel_1568.jpg?lang=fr)",
+      "caption": ""
+    }
+  ],
+  "description": "",
+  "commentary": "",
+  "history": [
+    {
+      "date": "2026-12-10T18:28:23.070432",
+      "type": "created",
+      "author": "Carla"
+    }
+  ],
+  "status_entry": 0,
+  "typology": "monument imaginaire ou disparu",
+  "contained_by_ensemble": {}
+}
