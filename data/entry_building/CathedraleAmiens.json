@@ -1,0 +1,51 @@
+{
+  "id": "CathedraleAmiens",
+  "QID_wikidata": "https://www.wikidata.org/wiki/Q106934",
+  "entry_type": "building",
+  "title": "Cathédrale Notre-Dame d'Amiens",
+  "creator": [
+    {
+      "xml_id": "RobertDeLuzarches",
+      "role": "architecte"
+    }
+  ],
+  "dateCreated": {
+    "startYear": 1220,
+    "endYear": 1220,
+    "text": "1220"
+  },
+  "location": {
+    "type": "place",
+    "place": {
+      "city": "Amiens",
+      "country": "France",
+      "coordinates": {
+        "latitude": 49.89457,
+        "longitude": 2.3021
+      }
+    }
+  },
+  "related_works": [],
+  "bibliography": [],
+  "illustrations": [
+    {
+      "id": 0,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/0_Amiens_-_Cath%C3%A9drale_Notre-Dame_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "storage": "online",
+      "copyright": "Wikimedia Commons, CC BY 3.0, Jean-Pol GRANDMONT (https://commons.wikimedia.org/wiki/File:0_Amiens_-_Cath%C3%A9drale_Notre-Dame_(1).JPG?lang=fr)",
+      "caption": ""
+    }
+  ],
+  "description": "",
+  "commentary": "",
+  "history": [
+    {
+      "date": "2026-12-10T17:49:23.058854",
+      "type": "created",
+      "author": "Carla"
+    }
+  ],
+  "status_entry": 0,
+  "typology": "cathédrale",
+  "contained_by_ensemble": {}
+}
