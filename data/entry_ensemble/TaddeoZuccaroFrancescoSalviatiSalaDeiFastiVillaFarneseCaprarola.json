@@ -1,0 +1,54 @@
+{
+  "id": "TaddeoZuccaroFrancescoSalviatiSalaDeiFastiVillaFarneseCaprarola",
+  "QID_wikidata": "https://www.wikidata.org/wiki/Q119139959",
+  "entry_type": "ensemble",
+  "title": "Sala dei Fasti ou salon des Fastes farnésiens",
+  "creator": [
+    {
+      "xml_id": "TaddeoZuccaro",
+      "role": "peintre"
+    },
+    {
+      "xml_id": "FrancescoSalviati",
+      "role": "auteur du modèle"
+    }
+  ],
+  "dateCreated": {
+    "startYear": 1552,
+    "endYear": 1560,
+    "text": "1552-1560"
+  },
+  "location": {
+    "type": "holding_institution",
+    "institution": {
+      "name": "VillaFarnese",
+      "country": "Italie",
+      "place": "Caprarola",
+      "inventory_number": "",
+      "url": ""
+    }
+  },
+  "related_works": [],
+  "bibliography": [],
+  "illustrations": [
+    {
+      "id": 0,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Caprarola_-Villa_Farnese%2C_sala_dei_Fasti_Farnesiani-.jpg?utm_source=www.wikidata.org&utm_campaign=imageinfo&utm_content=original",
+      "storage": "online",
+      "copyright": "Wikimedia Commons, CC BY-SA 4.0, Etienne (Li)  (https://commons.wikimedia.org/wiki/File:Caprarola_-Villa_Farnese,_sala_dei_Fasti_Farnesiani-.jpg)",
+      "caption": ""
+    }
+  ],
+  "description": "",
+  "commentary": "",
+  "history": [
+    {
+      "date": "2026-12-14T11:13:24.150564",
+      "type": "created",
+      "author": "Carla"
+    }
+  ],
+  "status_entry": 0,
+  "typology": "ensemble décoratif",
+  "contains_works": []
+}
