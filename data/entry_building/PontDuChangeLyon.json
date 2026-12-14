@@ -1,0 +1,46 @@
+{
+  "id": "PontDuChangeLyon",
+  "QID_wikidata": "https://www.wikidata.org/wiki/Q3396641",
+  "entry_type": "building",
+  "title": "Pont du Change",
+  "creator": [],
+  "dateCreated": {
+    "startYear": 1070,
+    "endYear": 1070,
+    "text": "1070"
+  },
+  "location": {
+    "type": "place",
+    "place": {
+      "city": "Lyon",
+      "country": "France",
+      "coordinates": {
+        "latitude": 45.7632,
+        "longitude": 4.83055
+      }
+    }
+  },
+  "related_works": [],
+  "bibliography": [],
+  "illustrations": [
+    {
+      "id": 0,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Lyon_-_pont_Change_1944.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "storage": "online",
+      "copyright": "Wikimedia Commons, CC BY-SA 3.0, Ursus (https://commons.wikimedia.org/wiki/File:Lyon_-_pont_Change_1944.jpg?lang=fr)",
+      "caption": ""
+    }
+  ],
+  "description": "Le pont fut détruit en 1842 pour être remplacé par un nouveau pont, lui même détruit détruit en 1974.",
+  "commentary": "",
+  "history": [
+    {
+      "date": "2026-12-14T11:30:32.180615",
+      "type": "created",
+      "author": "Carla"
+    }
+  ],
+  "status_entry": 0,
+  "typology": "Pont",
+  "contained_by_ensemble": {}
+}
