@@ -1,0 +1,53 @@
+{
+  "id": "VieilleMajorMarseille",
+  "QID_wikidata": "https://www.wikidata.org/wiki/Q3585889",
+  "entry_type": "building",
+  "title": "Église de la vieille Major, ancienne cathédrale de Marseille.",
+  "creator": [],
+  "dateCreated": {
+    "startYear": 1200,
+    "endYear": 1799,
+    "text": "XIIIe-XVIIIe siècles"
+  },
+  "location": {
+    "type": "place",
+    "place": {
+      "city": "Marseille",
+      "country": "France",
+      "coordinates": {
+        "latitude": 43.2994,
+        "longitude": 5.36528
+      }
+    }
+  },
+  "related_works": [],
+  "bibliography": [],
+  "illustrations": [
+    {
+      "id": 0,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/%C3%89glise_de_la_vieille_Major.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "storage": "online",
+      "copyright": "Wikimedia Commons, CC BY-SA 3.0, Guiguilacagouille (https://commons.wikimedia.org/wiki/File:%C3%89glise_de_la_vieille_Major.JPG?lang=fr)",
+      "caption": ""
+    },
+    {
+      "id": 1,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/%C3%89glise_de_la_vieille_Major_Marseille_Mieusement.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "storage": "online",
+      "copyright": "Wikimedia Commons, Public domain, Coyau (https://commons.wikimedia.org/wiki/File:%C3%89glise_de_la_vieille_Major_Marseille_Mieusement.jpg?lang=fr)",
+      "caption": ""
+    }
+  ],
+  "description": "",
+  "commentary": "",
+  "history": [
+    {
+      "date": "2026-12-14T12:04:24.706616",
+      "type": "created",
+      "author": "Carla"
+    }
+  ],
+  "status_entry": 0,
+  "typology": "église",
+  "contained_by_ensemble": {}
+}
