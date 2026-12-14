@@ -1,0 +1,46 @@
+{
+  "id": "TourCarreeRoquemaure",
+  "QID_wikidata": "https://www.wikidata.org/wiki/Q22953681",
+  "entry_type": "building",
+  "title": "Tour carrée de Roquemaure",
+  "creator": [],
+  "dateCreated": {
+    "startYear": 1096,
+    "endYear": 1400,
+    "text": "1096-1400"
+  },
+  "location": {
+    "type": "place",
+    "place": {
+      "city": "Roquemaure",
+      "country": "France",
+      "coordinates": {
+        "latitude": 44.0536,
+        "longitude": 4.7801
+      }
+    }
+  },
+  "related_works": [],
+  "bibliography": [],
+  "illustrations": [
+    {
+      "id": 0,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/D%C3%A9tail_sur_la_tour_%C3%A0_Roquemaure.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "storage": "online",
+      "copyright": "Wikimedia Commons, CC BY-SA 3.0, Vi..Cult... (https://commons.wikimedia.org/wiki/File:D%C3%A9tail_sur_la_tour_%C3%A0_Roquemaure.JPG?lang=fr)",
+      "caption": ""
+    }
+  ],
+  "description": "",
+  "commentary": "",
+  "history": [
+    {
+      "date": "2026-12-14T11:59:15.719591",
+      "type": "created",
+      "author": "Carla"
+    }
+  ],
+  "status_entry": 0,
+  "typology": "Chateau",
+  "contained_by_ensemble": {}
+}
