@@ -1,0 +1,51 @@
+{
+  "id": "EgliseSaintNizierLyon",
+  "QID_wikidata": "https://www.wikidata.org/wiki/Q8250",
+  "entry_type": "building",
+  "title": "Église Saint-Nizier de Lyon",
+  "creator": [
+    {
+      "xml_id": "PhilibertDelorme",
+      "role": "architecte"
+    }
+  ],
+  "dateCreated": {
+    "startYear": 1300,
+    "endYear": 1590,
+    "text": "Début au XIVe - 1590"
+  },
+  "location": {
+    "type": "place",
+    "place": {
+      "city": null,
+      "country": null,
+      "coordinates": {
+        "latitude": 45.764711111,
+        "longitude": 4.833597222
+      }
+    }
+  },
+  "related_works": [],
+  "bibliography": [],
+  "illustrations": [
+    {
+      "id": 0,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/%C3%89glise_St_Nizier_Lyon_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "storage": "online",
+      "copyright": "Wikimedia Commons, CC BY-SA 4.0, Chabe01 (https://commons.wikimedia.org/wiki/File:%C3%89glise_St_Nizier_Lyon_5.jpg?lang=fr)",
+      "caption": ""
+    }
+  ],
+  "description": "",
+  "commentary": "",
+  "history": [
+    {
+      "date": "2026-12-14T11:26:38.528115",
+      "type": "created",
+      "author": "Carla"
+    }
+  ],
+  "status_entry": 0,
+  "typology": "église",
+  "contained_by_ensemble": {}
+}
