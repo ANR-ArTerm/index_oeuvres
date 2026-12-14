@@ -1,0 +1,62 @@
+{
+  "id": "PiazzaNavonaRome",
+  "QID_wikidata": " https://www.wikidata.org/wiki/Q463400",
+  "entry_type": "building",
+  "title": "Piazza Navona",
+  "creator": [
+    {
+      "xml_id": "Bernin",
+      "role": "architecte"
+    },
+    {
+      "xml_id": "FrancescoBorromini",
+      "role": "architecte"
+    }
+  ],
+  "dateCreated": {
+    "startYear": 1600,
+    "endYear": 1700,
+    "text": "XVIIe siècle"
+  },
+  "location": {
+    "type": "place",
+    "place": {
+      "city": null,
+      "country": "France",
+      "coordinates": {
+        "latitude": 41.89871,
+        "longitude": 12.47316
+      }
+    }
+  },
+  "related_works": [],
+  "bibliography": [],
+  "illustrations": [
+    {
+      "id": 0,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Paolo_Monti_-_Servizio_fotografico_%28Roma%2C_1966%29_-_BEIC_6329173.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "storage": "online",
+      "copyright": "Wikimedia Commons, CC BY-SA 4.0, Federico Leva (BEIC) (https://commons.wikimedia.org/wiki/File:Paolo_Monti_-_Servizio_fotografico_(Roma,_1966)_-_BEIC_6329173.jpg?lang=fr)",
+      "caption": ""
+    },
+    {
+      "id": 1,
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/PiazzaNavonaPanoramicaVerticale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "storage": "online",
+      "copyright": "Wikimedia Commons, CC BY-SA 4.0, Bargioni (https://commons.wikimedia.org/wiki/File:PiazzaNavonaPanoramicaVerticale.jpg?lang=fr)",
+      "caption": ""
+    }
+  ],
+  "description": "",
+  "commentary": "",
+  "history": [
+    {
+      "date": "2026-12-14T11:47:40.985187",
+      "type": "created",
+      "author": "Carla"
+    }
+  ],
+  "status_entry": 0,
+  "typology": "Place",
+  "contained_by_ensemble": {}
+}
